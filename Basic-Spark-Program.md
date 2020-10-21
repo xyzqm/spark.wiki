@@ -10,9 +10,7 @@ main() {
   a =  1*1+4//-2;
   print('The value of a: {a}');
   b = a - 0.5;
-  print('The value of b: {b
-***
-}');
+  print('The value of b: {b}');
 }
 ```
 Check out test.txt for more details!
