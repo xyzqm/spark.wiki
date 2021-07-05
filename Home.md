@@ -1,3 +1,3 @@
-# Welcome to the MakeALanguage wiki!
+# Welcome to the spark wiki!
 Check out a basic program [here](https://github.com/dantheking-crypto/MakeALanguage/wiki/Basic-Spark-Program).<br>
 [Please also check out my todo list, and see if you can help out! 😄 ](https://github.com/dantheking-crypto/spark/projects)
