@@ -45,4 +45,4 @@ Something interesting happens here; we declare a function named `sub` within our
 You may have already noticed the `program: ` keyword when we were talking about functions. You also may have already guessed that this signifies the main code of the block; everything between `program: ` and the closing bracket is what will be executed.
 #### The print function ####
 The `spark` implementation of print is quite similar to that in python. Here's an example print statement that showcases how to use it:<br>
-`print('Value of a: {a}; we can also add and multiply strings like so: {'adding' + ' strings' * 2}`
+`print('Value of a: {a}; we can also add and multiply strings like so: {'adding' + ' strings' * 2}')`
